@@ -1,0 +1,22 @@
+[
+  {
+    "id": "visionaria",
+    "name": "La Visionaria",
+    "avatar": "assets/narrators/visionaria.svg",
+    "lines": {
+      "intro": [
+        "¡La curiosidad enciende la chispa!"
+      ]
+    }
+  },
+  {
+    "id": "metodico",
+    "name": "El Metódico",
+    "avatar": "assets/narrators/metodico.svg",
+    "lines": {
+      "intro": [
+        "Orden primero, intuición después."
+      ]
+    }
+  }
+]

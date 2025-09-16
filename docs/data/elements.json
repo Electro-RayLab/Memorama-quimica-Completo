@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Hidrógeno",
+    "symbol": "H",
+    "Z": 1,
+    "origin": "Del griego 'hydro' (agua) + 'genes' (formador)",
+    "discovery": "H. Cavendish (1766)",
+    "mainUse": "Combustible experimental",
+    "facts": [
+      "Más abundante del universo"
+    ]
+  },
+  {
+    "name": "Helio",
+    "symbol": "He",
+    "Z": 2,
+    "origin": "Del griego 'helios' (Sol)",
+    "discovery": "J. Janssen & N. Lockyer (1868)",
+    "mainUse": "Globos, criogenia",
+    "facts": [
+      "Gas noble inerte"
+    ]
+  }
+]

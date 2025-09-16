@@ -1,0 +1,1 @@
+export const sfx={play:(x)=>console.log('sfx',x)};

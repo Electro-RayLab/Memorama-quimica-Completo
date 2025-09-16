@@ -6,6 +6,12 @@
     "lines": {
       "intro": [
         "¡La curiosidad enciende la chispa!"
+      ],
+      "praise": [
+        "¡Muy bien!"
+      ],
+      "roast": [
+        "Error, inténtalo de nuevo."
       ]
     }
   },
@@ -15,7 +21,29 @@
     "avatar": "assets/narrators/metodico.svg",
     "lines": {
       "intro": [
-        "Orden primero, intuición después."
+        "Orden y método."
+      ],
+      "praise": [
+        "Preciso."
+      ],
+      "roast": [
+        "Cuidado con el método."
+      ]
+    }
+  },
+  {
+    "id": "curiosa",
+    "name": "La Curiosa",
+    "avatar": "assets/narrators/curiosa.svg",
+    "lines": {
+      "intro": [
+        "¡Qué emoción!"
+      ],
+      "praise": [
+        "Buen ojo."
+      ],
+      "roast": [
+        "Casi lo logran."
       ]
     }
   }

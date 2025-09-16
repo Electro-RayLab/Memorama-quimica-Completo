@@ -3,22 +3,440 @@
     "name": "Hidrógeno",
     "symbol": "H",
     "Z": 1,
-    "origin": "Del griego 'hydro' (agua) + 'genes' (formador)",
-    "discovery": "H. Cavendish (1766)",
-    "mainUse": "Combustible experimental",
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
     "facts": [
-      "Más abundante del universo"
+      "Ejemplo de hecho 1"
     ]
   },
   {
     "name": "Helio",
     "symbol": "He",
     "Z": 2,
-    "origin": "Del griego 'helios' (Sol)",
-    "discovery": "J. Janssen & N. Lockyer (1868)",
-    "mainUse": "Globos, criogenia",
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
     "facts": [
-      "Gas noble inerte"
+      "Ejemplo de hecho 2"
+    ]
+  },
+  {
+    "name": "Litio",
+    "symbol": "Li",
+    "Z": 3,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 3"
+    ]
+  },
+  {
+    "name": "Berilio",
+    "symbol": "Be",
+    "Z": 4,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 4"
+    ]
+  },
+  {
+    "name": "Boro",
+    "symbol": "B",
+    "Z": 5,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 5"
+    ]
+  },
+  {
+    "name": "Carbono",
+    "symbol": "C",
+    "Z": 6,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 6"
+    ]
+  },
+  {
+    "name": "Nitrógeno",
+    "symbol": "N",
+    "Z": 7,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 7"
+    ]
+  },
+  {
+    "name": "Oxígeno",
+    "symbol": "O",
+    "Z": 8,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 8"
+    ]
+  },
+  {
+    "name": "Flúor",
+    "symbol": "F",
+    "Z": 9,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 9"
+    ]
+  },
+  {
+    "name": "Neón",
+    "symbol": "Ne",
+    "Z": 10,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 10"
+    ]
+  },
+  {
+    "name": "Sodio",
+    "symbol": "Na",
+    "Z": 11,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 11"
+    ]
+  },
+  {
+    "name": "Magnesio",
+    "symbol": "Mg",
+    "Z": 12,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 12"
+    ]
+  },
+  {
+    "name": "Aluminio",
+    "symbol": "Al",
+    "Z": 13,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 13"
+    ]
+  },
+  {
+    "name": "Silicio",
+    "symbol": "Si",
+    "Z": 14,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 14"
+    ]
+  },
+  {
+    "name": "Fósforo",
+    "symbol": "P",
+    "Z": 15,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 15"
+    ]
+  },
+  {
+    "name": "Azufre",
+    "symbol": "S",
+    "Z": 16,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 16"
+    ]
+  },
+  {
+    "name": "Cloro",
+    "symbol": "Cl",
+    "Z": 17,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 17"
+    ]
+  },
+  {
+    "name": "Argón",
+    "symbol": "Ar",
+    "Z": 18,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 18"
+    ]
+  },
+  {
+    "name": "Potasio",
+    "symbol": "K",
+    "Z": 19,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 19"
+    ]
+  },
+  {
+    "name": "Calcio",
+    "symbol": "Ca",
+    "Z": 20,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 20"
+    ]
+  },
+  {
+    "name": "Escandio",
+    "symbol": "Sc",
+    "Z": 21,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 21"
+    ]
+  },
+  {
+    "name": "Titanio",
+    "symbol": "Ti",
+    "Z": 22,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 22"
+    ]
+  },
+  {
+    "name": "Vanadio",
+    "symbol": "V",
+    "Z": 23,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 23"
+    ]
+  },
+  {
+    "name": "Cromo",
+    "symbol": "Cr",
+    "Z": 24,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 24"
+    ]
+  },
+  {
+    "name": "Manganeso",
+    "symbol": "Mn",
+    "Z": 25,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 25"
+    ]
+  },
+  {
+    "name": "Hierro",
+    "symbol": "Fe",
+    "Z": 26,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 26"
+    ]
+  },
+  {
+    "name": "Cobalto",
+    "symbol": "Co",
+    "Z": 27,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 27"
+    ]
+  },
+  {
+    "name": "Níquel",
+    "symbol": "Ni",
+    "Z": 28,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 28"
+    ]
+  },
+  {
+    "name": "Cobre",
+    "symbol": "Cu",
+    "Z": 29,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 29"
+    ]
+  },
+  {
+    "name": "Zinc",
+    "symbol": "Zn",
+    "Z": 30,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 30"
+    ]
+  },
+  {
+    "name": "Galio",
+    "symbol": "Ga",
+    "Z": 31,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 31"
+    ]
+  },
+  {
+    "name": "Germanio",
+    "symbol": "Ge",
+    "Z": 32,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 32"
+    ]
+  },
+  {
+    "name": "Arsénico",
+    "symbol": "As",
+    "Z": 33,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 33"
+    ]
+  },
+  {
+    "name": "Selenio",
+    "symbol": "Se",
+    "Z": 34,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 34"
+    ]
+  },
+  {
+    "name": "Bromo",
+    "symbol": "Br",
+    "Z": 35,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 35"
+    ]
+  },
+  {
+    "name": "Kriptón",
+    "symbol": "Kr",
+    "Z": 36,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 36"
+    ]
+  },
+  {
+    "name": "Rubidio",
+    "symbol": "Rb",
+    "Z": 37,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 37"
+    ]
+  },
+  {
+    "name": "Estroncio",
+    "symbol": "Sr",
+    "Z": 38,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 38"
+    ]
+  },
+  {
+    "name": "Itrio",
+    "symbol": "Y",
+    "Z": 39,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 39"
+    ]
+  },
+  {
+    "name": "Circonio",
+    "symbol": "Zr",
+    "Z": 40,
+    "origin": "Origen histórico",
+    "discovery": "Descubrimiento histórico",
+    "mainUse": "Uso principal educativo",
+    "facts": [
+      "Ejemplo de hecho 40"
     ]
   }
 ]

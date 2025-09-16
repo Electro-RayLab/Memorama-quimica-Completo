@@ -1,1 +1,1 @@
-console.log('Memorama — Tabla Periódica listo');
+console.log('Juego cargado');

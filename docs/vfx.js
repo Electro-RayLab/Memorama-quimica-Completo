@@ -1,0 +1,1 @@
+export function sparkBurst(){console.log('spark')} export function smokePuff(){console.log('smoke')}

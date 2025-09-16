@@ -1,5 +1,5 @@
-# Memorama — Deploy en GitHub Pages (/docs)
+# Memorama — con 40 elementos
 
-1. Sube esta carpeta `docs/` a tu repo.
-2. Activa GitHub Pages → Source: main, Folder: /docs.
-3. Abre la URL generada.
+1. Sube la carpeta `docs/` a GitHub.
+2. Activa Pages con `/docs`.
+3. Abre la URL.
